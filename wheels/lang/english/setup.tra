@@ -237,3 +237,8 @@ Mostly, this journal contains a mixture of quasi-religious speculation and milit
 @3171="Walk with Ilmater's blessing."
 @3172="May your path be righteous."
 @3173="As Balthazar sees you, so we see you also."
+
+// Missing in oryginal traify scripts entries
+
+@10000 = ~This head is silent.~
+@10001 = ~Some enchantment seems to be keeping you from approaching the head. You cannot immediately discern its source, though you sense that it is somewhere close by.~
