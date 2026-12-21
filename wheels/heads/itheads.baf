@@ -8,12 +8,11 @@ END
 
 IF
 	Clicked([ANYONE])
-	GlobalLT("Chapter","GLOBAL",%bg2_chapter_9%)
-	Global("ClickedHeads","MYAREA",0)
+	Global("ClickedHeads","AR4000",0)
 THEN
 	RESPONSE #100
 		ClearAllActions()
-		SetGlobal("ClickedHeads","MYAREA",1)
+		SetGlobal("ClickedHeads","AR4000",1)
 		StartCutSceneMode()
 		StartCutScene("Cut204a")
 END
@@ -31,13 +30,13 @@ END
 
 IF
 	Clicked([ANYONE])
-	Global("ClickedHeads","MYAREA",1)
+	Global("ClickedHeads","AR4000",1)
 	OR(2)
 		Global("DMWWGrove","GLOBAL",0)
 		Global("DMWWGrove","GLOBAL",2)
 THEN
 	RESPONSE #100
-		DisplayString(Myself,~This head is silent.~) 
+		DisplayString(Myself,@10000) 
 END
 
 IF
@@ -46,7 +45,7 @@ IF
 	Global("DMWWGrove","GLOBAL",0)
 THEN
 	RESPONSE #100
-		DisplayString(Myself,~Some enchantment seems to be keeping you from approaching the head. You cannot immediately discern its source, though you sense that it is somewhere close by.~)
+		DisplayString(Myself,@10001)
 END
 
 IF
@@ -55,6 +54,6 @@ IF
 	Global("DMWWGrove","GLOBAL",2)
 THEN
 	RESPONSE #100
-		DisplayString(Myself,~This head is silent.~) 
+		DisplayString(Myself,@10000) 
 END
 

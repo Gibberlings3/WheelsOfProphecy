@@ -1,0 +1,236 @@
+// TP2 entries - starting at 1
+
+@1    = ~The Wheels of Prophecy mod do BG II EE, EET, BG II i BGT~ 
+@2    = ~Modyfikacja Wheels of Prophecy wymaga Tronu Bhaala, wydaje siê, ze nie jest on zainstalowany.~
+@3    = ~Próbujesz zainstalowaæ Wheels of Prophecy po zainstalowaniu Sword Coast Stratagems. To z³a kolejnoœæ i najprawdopodobniej spowoduje wyst¹pienie b³êdów. Odinstaluj SCS, zainstaluj WoP, a nastêpnie ponownie zainstaluj SCS.~
+
+
+// Journal entries - starting at 1000
+
+@1000 = ~Spotkanie bez nastêpstw
+
+Uda³o siê mi znaleŸæ drogê do klasztoru, po czym przyszed³ czas na konfrontacjê z Baltazarem, jednak czegoœ mnie to nauczy³o. By³ wœciek³y z powodu mojego wtargniêcia, jednak pozwoli³ mi odejœæ... co, jak s¹dzê, na tê chwilê by³o najlepszym rozwi¹zaniem. Co ciekawe, podobnie jak Melissana, uwa¿a, ¿e muszê pokonaæ Sendai i Abazigala.~
+@1001 = ~Spotkanie z Baltazarem
+
+Zniecierpliwi³ mnie ju¿ ca³y ten nimb tajemnicy spowijaj¹cy Baltazara, przyszed³ zatem czas na konfrontacjê. Okazuje siê, ¿e on sam jest pomiotem Bhaala, w dodatku ni mniej ni wiêcej, jednym z Pi¹tki. Zgodnie z moimi oczekiwaniami, nasze spotkanie zakoñczy³o siê krwawo, jednak powiedzia³ coœ, co mnie zaskoczy³o: jego celem by³o zniszczenie piêtna Bhaala, a nie wskrzeszenie go.~
+@1002 = ~Objawienia Abazigala
+
+Abazigal twierdzi, ¿e Baltazar jest pomiotem Bhaala oraz jednym z Pi¹tki. Wed³ug pó³smoka celem mnicha jest nastawienie mnie przeciwko Sendai i samemu Abazigalowi, tak bym zosta³ ostatnim obok Baltazara dzieckiem Pana Mordu. Czy jednak Abazigal jest wiarygodn¹ osob¹ to inna kwestia.~ ~Objawienia Abazigala
+
+Abazigal twierdzi, ¿e Baltazar jest pomiotem Bhaala oraz jednym z Pi¹tki. Wed³ug pó³smoka celem mnicha jest nastawienie mnie przeciwko Sendai i samemu Abazigalowi, tak bym zosta³a ostatnim obok Baltazara dzieckiem Pana Mordu. Czy jednak Abazigal jest wiarygodn¹ osob¹ to inna kwestia.~
+@1003 = ~Objawienia Sendai
+
+Sendai twierdzi, ¿e Baltazar jest pomiotem Bhaala oraz jednym z Pi¹tki. Wed³ug mrocznej elfki celem mnicha jest nastawienie mnie przeciwko Abazigalowi i samej Sendai, tak bym zosta³ ostatnim obok Baltazara dzieckiem Pana Mordu. Czy jednak Sendai jest wiarygodn¹ osob¹ to inna kwestia.~ ~Objawienia Sendai
+
+Sendai twierdzi, ¿e Baltazar jest pomiotem Bhaala oraz jednym z Pi¹tki. Wed³ug mrocznej elfki celem mnicha jest nastawienie mnie przeciwko Abazigalowi i samej Sendai, tak bym zosta³a ostatnim obok Baltazara dzieckiem Pana Mordu. Czy jednak Sendai jest wiarygodn¹ osob¹ to inna kwestia.~
+@1004 = ~Melissana i Baltazar
+
+Wtargnêliœmy do sali tronowej klasztoru tylko po to, by ujrzeæ Melissanê potykaj¹c¹ siê z Baltazarem! Okaza³o siê, i¿ to w³aœnie Melissana kierowa³a przez ca³y czas poczynaniami Pi¹tki! Razem z Baltazarem zawarliœmy krótkotrwa³e przymierze w celu zg³adzenia Melissany, jednak tylko do momentu, gdy zaczêliœmy walczyæ miêdzy sob¹. Moje starcia z rodzeñstwem nigdy nie wygl¹da³y na pokojowe pertraktacje, nie inaczej by³o i tym razem. W ka¿dym razie, pozosta³ ju¿ tylko jeden cz³onek Pi¹tki.~
+@1005 = ~Melissana i Baltazar
+
+Wtargnêliœmy do sali tronowej klasztoru tylko po to, by ujrzeæ Melissanê potykaj¹c¹ siê z Baltazarem! Okaza³o siê, i¿ to w³aœnie Melissana kierowa³a przez ca³y czas poczynaniami Pi¹tki! Razem z Baltazarem zawarliœmy krótkotrwa³e przymierze w celu zg³adzenia Melissany. Moje starania, by przekonaæ mnicha do sprzymierzenia siê ze mn¹, spe³z³y na niczym, zamiast tego wola³ on targn¹æ siê na swoje ¿ycie. W ka¿dym razie teraz pozosta³ ju¿ tylko jeden cz³onek Pi¹tki.~ 
+@1006 = ~Melissana i Baltazar
+
+Wtargnêliœmy do sali tronowej klasztoru tylko po to, by ujrzeæ Melissanê potykaj¹c¹ siê z Baltazarem! Mimo jego twierdzeñ, i¿ w³aœnie Melissana przewodzi³a poczynaniami Pi¹tki, zdecydowaliœmy zetrzeæ siê z mnichem, gdy¿ przede wszystkim jest on pomiotem Bhaala, a tak¿e cz³onkiem wspomnianej Pi¹tki. Podczas walki Melissana uciek³a z pola bitwy, i nie wiadomo, gdzie jest teraz. W ka¿dym razie teraz pozosta³ ju¿ tylko jeden cz³onek Pi¹tki.~
+@1007 = ~Melissana i Baltazar
+
+Wtargnêliœmy do sali tronowej klasztoru tylko po to, by ujrzeæ Melissanê potykaj¹c¹ siê z Baltazarem! Okaza³o siê, i¿ to w³aœnie Melissana kierowa³a przez ca³y czas poczynaniami Pi¹tki! Razem z Baltazarem po³¹czyliœmy si³y, by j¹ zg³adziæ... i teraz brniemy w nie³atwy sojusz. Jednak, czy przetrwa on œmieræ ostatniej pozosta³ej przy ¿yciu osoby z Pi¹tki, trudno powiedzieæ.~ 
+@1009 = ~Zdemaskowanie Melissany
+
+Pokonaliœmy Abazigala, jednak tu¿ przed sw¹ œmierci¹ pó³smok przekaza³ mi niepokoj¹c¹ wizjê Melissany triumfuj¹cej nad cia³em Baltazara. Wydaje siê byæ oczywistym, ¿e to w³aœnie Melissana przez ca³y czas dzia³a na rzecz wskrzeszenia Bhaala. W zwi¹zku z tym nie pozostaje mi nic innego, jak stan¹æ do walki z Sendai i liczyæ, ¿e w jej enklawie znajdê te¿ Melissanê.~
+@1010 = ~Zdemaskowanie Melissany
+
+Pokonaliœmy Sendai, jednak tu¿ przed sw¹ œmierci¹ mroczna elfka przekaza³a mi niepokoj¹c¹ wizjê Melissany triumfuj¹cej nad cia³em Baltazara. Wydaje siê byæ oczywistym, ¿e to w³aœnie Melissana przez ca³y czas dzia³a na rzecz wskrzeszenia Bhaala. W zwi¹zku z tym nie pozostaje mi nic innego, jak stan¹æ do walki z Abazigalem i liczyæ, ¿e w jego kryjówce znajdê te¿ Melissanê.~
+@1011 = ~Czy¿by koniec by³ bliski?
+
+Abazigal, Sendai, Baltazar, Yaga-Shura oraz Illasera. Najpotê¿niejsze spoœród pomiotu Bhaala nie ¿yj¹, a wraz z nimi zginê³a przywódczyni Pi¹tki, Melissana. Nie mam pewnoœci, co jeszcze mo¿e siê wydarzyæ... nast¹pi powrót Bhaala? Czarodziej Elminster zasugerowa³, bym uda³ siê do gaju elfów, gdzie mogê uzyskaæ wiêcej odpowiedzi na drêcz¹ce mnie pytania. Czujê, ¿e Sfera kieszeniowa bêdzie w stanie przenieœæ mnie bezpoœrednio na miejsce, co nasuwa mi wniosek, ¿e sugestia starca mo¿e mieæ jak¹œ wartoœæ.  Có¿ jednak czeka mnie w gaju? Tego nie wiem.~ ~Czy¿by koniec by³ bliski?
+
+Abazigal, Sendai, Baltazar, Yaga-Shura oraz Illasera. Najpotê¿niejsze spoœród pomiotu Bhaala nie ¿yj¹, a wraz z nimi zginê³a przywódczyni Pi¹tki, Melissana. Nie mam pewnoœci, co jeszcze mo¿e siê wydarzyæ... nast¹pi powrót Bhaala? Czarodziej Elminster zasugerowa³, bym uda³a siê do gaju elfów, gdzie mogê uzyskaæ wiêcej odpowiedzi na drêcz¹ce mnie pytania. Czujê, ¿e Sfera kieszeniowa bêdzie w stanie przenieœæ mnie bezpoœrednio na miejsce, co nasuwa mi wniosek, ¿e sugestia starca mo¿e mieæ jak¹œ wartoœæ. Có¿ jednak czeka mnie w gaju? Tego nie wiem.~
+@1012 = ~Czy¿by koniec by³ bliski?
+
+Abazigal, Sendai, Baltazar, Yaga-Shura oraz Illasera. Najpotê¿niejsze spoœród pomiotu Bhaala nie ¿yj¹, jednak wci¹¿ pozostaje przywódczyni Pi¹tki, Melissana. Obawiam siê jednak, ¿e mo¿e ju¿ mieæ to, czego poszukiwa³a... esencji, która pozwoli jej wskrzesiæ Bhaala. Czarodziej Elminster zasugerowa³, bym uda³ siê do gaju elfów, gdzie mogê uzyskaæ wiêcej odpowiedzi na drêcz¹ce mnie pytania. Czujê, ¿e Sfera kieszeniowa bêdzie w stanie przenieœæ mnie bezpoœrednio na miejsce, co nasuwa mi wniosek, ¿e sugestia starca mo¿e mieæ jak¹œ wartoœæ.  Có¿ jednak czeka mnie w gaju? Tego nie wiem.~ ~Czy¿by koniec by³ bliski?
+
+Abazigal, Sendai, Baltazar, Yaga-Shura oraz Illasera. Najpotê¿niejsze spoœród pomiotu Bhaala nie ¿yj¹, jednak wci¹¿ pozostaje przywódczyni Pi¹tki, Melissana. Obawiam siê jednak, ¿e mo¿e ju¿ mieæ to, czego poszukiwa³a... esencji, która pozwoli jej wskrzesiæ Bhaala. Czarodziej Elminster zasugerowa³, bym uda³a siê do gaju elfów, gdzie mogê uzyskaæ wiêcej odpowiedzi na drêcz¹ce mnie pytania. Czujê, ¿e Sfera kieszeniowa bêdzie w stanie przenieœæ mnie bezpoœrednio na miejsce, co nasuwa mi wniosek, ¿e sugestia starca mo¿e mieæ jak¹œ wartoœæ.  Có¿ jednak czeka mnie w gaju? Tego nie wiem.~
+@1013 = ~Powrót do Baltazara
+
+Abazigal i Sendai s¹ martwi. Jedyne, co mi pozosta³o, to powrót do Klasztoru i przekazanie mojemu nietypowemu sojusznikowi wieœci, jakie uda³o siê mi zdobyæ. Oka¿e siê, czy nasz sojusz przetrwa moje sprawozdanie.~
+@1014 = ~Czy¿by koniec by³ bliski?
+
+Abazigal, Sendai, Yaga-Shura, Illasera oraz Melissana. Moi najpotê¿niejsi przeciwnicy s¹ martwi, pozostaliœmy tylko ja i Baltazar. Jednak ka¿de z nas wie, ¿e to jeszcze nie koniec. Mnich zasugerowa³, bym z pomoc¹ Sfery kieszeniowej uda³ siê do gaju elfów, gdzie mogê uzyskaæ wiêcej odpowiedzi na drêcz¹ce mnie pytania... Nie widzê obecnie innej mo¿liwoœci. Có¿ jednak czeka mnie w gaju? Tego nie wiem.~ ~Czy¿by koniec by³ bliski?
+
+Abazigal, Sendai, Yaga-Shura, Illasera oraz Melissana. Moi najpotê¿niejsi przeciwnicy s¹ martwi, pozostaliœmy tylko ja i Baltazar. Jednak ka¿de z nas wie, ¿e to jeszcze nie koniec. Mnich zasugerowa³, bym z pomoc¹ Sfery kieszeniowej uda³a siê do gaju elfów, gdzie mogê uzyskaæ wiêcej odpowiedzi na drêcz¹ce mnie pytania... Nie widzê obecnie innej mo¿liwoœci. Có¿ jednak czeka mnie w gaju? Tego nie wiem.~
+@1015 = ~Czy¿by koniec by³ bliski?
+
+Abazigal, Sendai, Yaga-Shura, Illasera oraz ten ufny g³upiec Baltazar. Najpotê¿niejsze spoœród pomiotu Bhaala nie ¿yj¹, a wraz z nimi poleg³a ich przywódczyni, Melissana. Nie mam pewnoœci, co jeszcze mo¿e siê wydarzyæ... nast¹pi powrót Bhaala? W swoim dzienniku Baltazar zasugerowa³, ¿e odpowiedŸ mo¿e kryæ siê w gaju elfów. Czujê, ¿e Sfera kieszeniowa bêdzie w stanie przenieœæ mnie bezpoœrednio na miejsce, co nasuwa mi wniosek, ¿e nale¿y to uczyniæ. Có¿ jednak czeka mnie w gaju? Tego nie wiem.~
+@1016 = ~Czy¿by koniec by³ bliski?
+
+Abazigal, Sendai, Baltazar, Yaga-Shura, Illasera. Najpotê¿niejsze spoœród pomiotu Bhaala nie ¿yj¹, jednak wci¹¿ pozostaje przywódczyni Pi¹tki, Melissana. Obawiam siê jednak, ¿e mo¿e ju¿ mieæ to, czego poszukiwa³a... esencji, która pozwoli jej wskrzesiæ Bhaala. W swoim dzienniku Baltazar zasugerowa³, ¿e odpowiedŸ mo¿e kryæ siê w gaju elfów. Czujê, ¿e Sfera kieszeniowa bêdzie w stanie przenieœæ mnie bezpoœrednio na miejsce, co nasuwa mi wniosek, ¿e nale¿y to uczyniæ. Có¿ jednak czeka mnie w gaju? Tego nie wiem.~
+@1018 = ~Sojusz z Baltazarem
+
+Ku mojemu zaskoczeniu mój nie³atwy sojusz z mnichem Baltazarem przetrwa³. Wspólnie mamy zamiar stan¹æ przeciwko Melissanie na Tronie Bhaala.~ 
+@1019 = ~Tyle w temacie Baltazara
+
+Nie potrzebowaliœmy wiêcej pomocy Baltazara, wiêc z miejsca siê go pozbyliœmy. Moje ostateczne starcie z Melissan¹ nie bêdzie ograniczane jego obecnoœci¹.~
+
+@1020 = ~Objawienia solara
+
+Potê¿ne dzieci Bhaala, z którymi walczê, te, które niezmordowanie poluj¹ na pozosta³e potomstwo, zw¹ siê „Pi¹tk¹”. Podobnie jak ja, to najpotê¿niejsze z dzieci Bhaala i maj¹ w sobie du¿¹ czêœæ boskiej esencji Bhaala
+
+Wygl¹da na to, ¿e Pi¹tka mia³a tylko jeden cel... Jej cz³onkowie byli zbyt silni, by walczyæ ze sob¹ nawzajem, dlatego po³¹czyli swoje si³y i polowali na pozosta³e dzieci Bhaala. Potem chcieli wskrzesiæ naszego ojca i zostaæ jego genera³ami w œwiecie œmiertelników. Pierwsz¹ czêœæ tego planu w du¿ej mierze uda³o siê im zrealizowaæ, ale teraz czworo z nich nie ¿yje.
+
+Problem w tym, ¿e mieli oni w sobie tak wiele esencji Bhaala, ¿e bóg mo¿e byæ bli¿szy wskrzeszenia ni¿ kiedykolwiek wczeœniej. Mo¿e to w³aœnie dzie³o próbuje teraz zakoñczyæ ostatnie z Pi¹tki, a ja nie mam wyboru, ni¿ spróbowaæ go powstrzymaæ. Mo¿e w ten sposób wszystko to siê zakoñczy.
+
+Solar otworzy³a przede mn¹ czwarte pomieszczenie z prób¹. Bior¹c pod uwagê to, jak blisko jestem zakoñczenia, ¿e nawet po przejœciu tej próby, wci¹¿ pozostanie jeszcze jedna.~ 
+@1021 = ~Spotkanie z Baltazarem
+
+W koñcu uda³o mi siê spotkaæ z Baltazarem, g³ow¹ zakonu w Amkethran. Choæ jego przyjêcie nie by³o zbyt serdeczne, to jednak pozwoli³ mi pozostaæ w mieœcie, o ile nie bêdê próbowa³ wejœæ do klasztoru lub w jakikolwiek inny sposób mieszaæ siê do jego spraw... a tak¿e przekaza³ mi mapy pokazuj¹ce drogê do enklaw potomstwa Bhaala, które prawdopodobnie zdoby³ od Melissany.
+
+Miejsce pobytu Melissany wydaje siê byæ tajemnic¹. Nie mam pe³nego rozeznania, co do intencji Baltazara, jednak dostanie siê do jego przypominaj¹cego twierdzê Klasztoru nie bêdzie ³atwym zadaniem. Alternatyw¹ jest podró¿ do enklaw i konfrontacja z pomiotami Bhaala tak silnie zaanga¿owanymi w œciganie mnie.~ ~Spotkanie z Baltazarem
+
+W koñcu uda³o mi siê spotkaæ z Baltazarem, g³ow¹ zakonu w Amkethran. Choæ jego przyjêcie nie by³o zbyt serdeczne, to jednak pozwoli³ mi pozostaæ w mieœcie, o ile nie bêdê próbowa³a wejœæ do klasztoru lub w jakikolwiek inny sposób mieszaæ siê do jego spraw... a tak¿e przekaza³ mi mapy pokazuj¹ce drogê do enklaw potomstwa Bhaala, które prawdopodobnie zdoby³ od Melissany.
+
+Miejsce pobytu Melissany wydaje siê byæ tajemnic¹. Nie mam pe³nego rozeznania, co do intencji Baltazara, jednak dostanie siê do jego przypominaj¹cego twierdzê Klasztoru nie bêdzie ³atwym zadaniem. Alternatyw¹ jest podró¿ do enklaw i konfrontacja z pomiotami Bhaala tak silnie zaanga¿owanymi w œciganie mnie.~
+@2000 = ~Odwrócenie odpornoœci~
+@2001 = ~Po powrocie do Amkethran Baltazar rozpocz¹³ wprowadzanie zmian maj¹cych wieœæ ku lepszemu. <CHARNAME> dobrze nauczy³ go znaczenia s³owa „dobro”. Zawsze ju¿ nosi³ w sobie poczucie winy, przypomina³o mu ono, by nigdy wiêcej nie pope³niæ tego samego b³êdu. Pozostali przestêpcy zostali szybko wyparci z tego miejsca, które sta³o siê atrakcyjnym dla osadników i kupców. Przez lata Amkethran uros³o do rangi kwitn¹cego miasta i centrum kulturalnego dla ca³ej krainy, znane z pokoju i wspó³czucia. Baltazar odegra³ tak¿e g³ówn¹ rolê w stworzeniu Stra¿y Klasztornej, elitarnej grupy paladynów i mnichów, którzy zaprzysiêgli chroniæ zwyk³y lud przed jak¹kolwiek form¹ tyranii. Jego czyny szybko zaskarbi³y mu szacunek i zaufanie jego poddanych. Powiadaj¹, ¿e gdy Baltazar do¿y³ sêdziwego wieku i zakoñczy³ swe dzie³o, najczêœciej mo¿na go by³o spotkaæ, gdy wpatrywa³ siê w niebo, a w jego wspomnieniach pojawia³ siê <CHARNAME>. Nastêpnie na zawsze opuœci³ Amkethran pielgrzymuj¹c do Candlekeep... by ostatecznie podziêkowaæ za odnaleziony spokój i na w³asne oczy zobaczyæ skromne pocz¹tki legendy.~ 
+@2002 = ~Po powrocie do Amkethran Baltazar rozpocz¹³ wprowadzanie zmian maj¹cych wieœæ ku lepszemu. <CHARNAME> dobrze nauczy³a go znaczenia s³owa „dobro”. Zawsze ju¿ nosi³ w sobie poczucie winy, przypomina³o mu ono, by nigdy wiêcej nie pope³niæ tego samego b³êdu. Pozostali przestêpcy zostali szybko wyparci z tego miejsca, które sta³o siê atrakcyjnym dla osadników i kupców. Przez lata Amkethran uros³o do rangi kwitn¹cego miasta i centrum kulturalnego dla ca³ej krainy, znane z pokoju i wspó³czucia. Baltazar odegra³ tak¿e g³ówn¹ rolê w stworzeniu Stra¿y Klasztornej, elitarnej grupy paladynów i mnichów, którzy zaprzysiêgli chroniæ zwyk³y lud przed jak¹kolwiek form¹ tyranii. Jego czyny szybko zaskarbi³y mu szacunek i zaufanie jego poddanych. Powiadaj¹, ¿e gdy Baltazar do¿y³ sêdziwego wieku i zakoñczy³ swe dzie³o, najczêœciej mo¿na go by³o spotkaæ, gdy wpatrywa³ siê w niebo, a w jego wspomnieniach pojawia³a siê <CHARNAME>. Nastêpnie na zawsze opuœci³ Amkethran pielgrzymuj¹c do Candlekeep... by ostatecznie podziêkowaæ za odnaleziony spokój i na w³asne oczy zobaczyæ skromne pocz¹tki legendy.~
+
+// misc strings, starting at 3000
+
+@3000 = ~Pani Melissana przebywa w klasztorze. Mieliœmy... drobne nieporozumienie, po którym poœpiesznie siê wycofa³a. Zajmê siê ni¹, gdy tylko skoñczê moje sprawy z tob¹.~
+
+// Melissan throne-room gloat cutscene
+
+@3001 = ~Zatem, Baltazarze, twoje ¿a³osne próby ocalenia dobiegaj¹ wreszcie koñca.~
+@3002 = ~Ale nie obawiaj siê, „stary druhu”, twoja esencja Bhaala siê nie zmarnuje.~
+@3003 = ~Tym sposobem zostaje dwójka. Trójka, jeœli liczyæ tego rozwydrzonego bachora.~
+@3004 = ~Baltazarze?~
+@3005 = ~Coœ ty zrobi³a, pani Melissano?~
+@3006 = ~Ach, Bhaalu, mój panie. Mój panie, jak¿e blisko jesteœ.~
+
+// Balthazar's scouts
+
+@3010 = ~Nasi zwiadowcy powrócili z Saradush, Baltazarze.~
+@3011 = ~Jakie wieœci przynieœli, bracie?~
+@3012 = ~Plotki siê potwierdzi³y, opacie. Miasto zosta³o doszczêtnie zniszczone.~
+@3013 = ~Yaga-Shura jest martwy. Przebywaj¹ce w mieœcie dzieci Bhaala te¿. Tylko <CHARNAME> ¿yje.~
+@3014 = ~Có¿, trudno. Choæ to wysoka cena.~
+@3015 = ~A co z armi¹?~
+@3016 = ~Nasze si³y wci¹¿ rosn¹. W ci¹gu tygodnia bêdziemy gotowi do wojny.~
+@3017 = ~To jednak ogromne obci¹¿enie dla ludnoœci Amkethran.~
+@3018 = ~Tak trudne czasy wymagaj¹ du¿ych poœwiêceñ.~
+
+// Undead monks
+
+@3020 = ~~
+@3021 = ~Urrr...~ [skelw01]
+@3022 = ~Giñ...~  [skelw03]
+@3023 = ~~ [shadow06]
+@3024 = ~~ [shadow07]
+
+// Melissan's ring
+
+@3030 = ~Pierœcieñ czarów Melissany
+
+Ten nas¹czony potê¿n¹ magi¹ pierœcieñ nie tylko chroni nosz¹c¹ go osobê, ale pozwala te¿ zapamiêtaæ wiêcej czarów, ni¿ to normalnie mo¿liwe. Jego historia nie jest znana; wszystko wskazuje na to, ¿e stworzy³a go sama Melissana.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +3
+– Rzuty obronne: +3
+– Umo¿liwia zapamiêtanie jednego dodatkowego czaru 9. poziomu~
+@3031 = ~Pierœcieñ czarów Melissany~
+
+// Balthazar's journal
+
+@3040 = ~Dziennik Baltazara~
+@3041 = ~Dziennik Baltazara
+
+Dziennik ten wype³niaj¹ w wiêkszoœci pseudoreligijne przemyœlenia i uwagi dotycz¹ce wojskowej logistyki. Rzuca ci siê jednak w oczy jedna rzecz: Baltazar pisze, ¿e Melissana robi³a wszystko, co w jej mocy, by utrzymaæ ciê z dala od elfickiej polany kamiennych g³ów. Wygl¹da na to, ¿e zale¿a³o jej na tym, by duchy lasu nigdy nie podzieli³y siê z tob¹ swoj¹ wiedz¹.~
+
+// Extra pocket plane travel options
+
+@3050 = ~Chcê siê udaæ do Amkethran.~
+@3051 = ~Odeœlij mnie na elfick¹ polanê w Lasach Tethyru.~
+
+// Bartender in Amkethran
+
+@3060 = ~W³aœciwie, to zastanawiam siê, czy nie masz przypadkiem na zbyciu zwoju liny.~
+@3061 = ~<CHARNAME>, pomiot Bhaala, <CHARNAME>, zguba Baltazara, wchodzi do mojej gospody i wszystko, o co prosi, to zwój zwyk³ej liny?~
+@3062 = ~Oto twoja lina, panie. Za darmo. Ta opowieœæ tygodniami bêdzie tu przyci¹gaæ klientów.~ ~Oto twoja lina, pani. Za darmo. Ta opowieœæ tygodniami bêdzie tu przyci¹gaæ klientów.~
+@3063 = ~Liny?!!~
+@3064 = ~<CHARNAME>, pomiot Bhaala, <CHARNAME>, zbawienie naszej wioski, wchodzi do mojej gospody i wszystko, o co prosi, to zwój zwyk³ej liny?~
+@3065 = ~Najemnicy wycofali siê z rozkazu Baltazara, a mnisi ju¿ niemal wrócili do swoich dawnych obowi¹zków. Plotki mówi¹, ¿e to za twoj¹ spraw¹, panie. Nasza wioska jest wolna! Co mogê dla ciebie zrobiæ? Tylko wyraŸ swe ¿yczenie!~ ~Najemnicy wycofali siê z rozkazu Baltazara, a mnisi ju¿ niemal wrócili do swoich dawnych obowi¹zków. Plotki mówi¹, ¿e to za twoj¹ spraw¹, pani. Nasza wioska jest wolna! Co mogê dla ciebie zrobiæ? Tylko wyraŸ swe ¿yczenie!~
+@3066 = ~Jak sobie ¿yczysz, panie. To tobie zawdziêczamy oswobodzenie naszej wioski... oby duchy piasków zawsze ci sprzyja³y.~ ~Jak sobie ¿yczysz, pani. To tobie zawdziêczamy oswobodzenie naszej wioski... oby duchy piasków zawsze ci sprzyja³y.~ // Graveyard ward
+
+// Graveyard ward
+
+@3070 = ~To przejœcie otoczono potê¿nymi zaklêciami ochronnymi. Jakaœ niewidzialna si³a ca³kowicie blokuje tunel.~
+
+// Panicked peasants
+
+@3080 = ~Armia Sendai ju¿ tu jest!~
+@3081 = ~Armia Abazigala ju¿ tu jest!~
+@3082 = ~Ratujcie siê!~
+
+// Merc leader
+
+@3090 = ~Dziêkujê ci za pomoc. Twoi ludzie walczyli dzielnie.~
+@3091 = ~Ruszaæ siê, ludzie. To by³a tylko pierwsza fala, musimy zabezpieczyæ wioskê.~
+
+// Sarevok's comment
+
+@3100 = ~<CHARNAME>, ten przyg³up w ogóle nie zdaje sobie sprawy z naszych prawdziwych mo¿liwoœci. Ta forteca nijak nie oprze siê naszej potêdze. Powiedz tylko s³owo, a przyst¹pimy do frontalnego ataku.~
+
+// Peasant backchat
+
+@3110 = ~Dziêki bogom! Wszyscy ¿o³nierze Baltazara pouciekali!~
+@3111 = ~Po odejœciu ¿o³nierzy, dostaniemy wreszcie wiêcej zapasów.~
+@3112 = ~Jak my tu przetrwamy bez Klasztoru?~
+@3113 = ~Byæ mo¿e jest dla nas jakaœ nadzieja, skoro Baltazara ju¿ nie ma.~
+@3114 = ~Baltazar zgotowa³ nam zgubê. Wszyscy poginiemy podczas kolejnych ataków.~
+@3115 = ~Nadci¹ga nasz koniec.~
+@3116 = ~Dlaczego mnisi nas opuœcili? Chronili nas tak d³ugo...~
+@3117 = ~Dziêki bogom! ¯o³nierze Baltazara siê wycofali!~
+@3118 = ~Wygl¹da na to, ¿e mnisi wreszcie odzyskali rozum, mo¿e nie wszystko jeszcze dla nas stracone.~
+@3119 = ~Baltazar obieca³ nas chroniæ. NajwyraŸniej coœ go odmieni³o.~
+@3120 = ~Nadchodzi wojna, to pewne. Tylko Baltazar mo¿e nas uratowaæ.~
+@3121 = ~Czy jest jeszcze dla nas jakaœ nadzieja?~
+@3122 = ~Mo¿e jednak uda nam siê przetrwaæ, skoro mnisi znowu strzeg¹ Amkethran?~
+@3123 = ~Kiedy powróci armia? Jesteœmy zgubieni!~
+@3124 = ~Myœlisz, ¿e to prawda, ¿e Baltazar nie ¿yje?~
+@3125 = ~Mnisi pouciekali z klasztoru!~
+@3126 = ~Potwory wkrótce powróc¹, czas uciekaæ z wioski!~
+@3127 = ~Najemnicy siê rozpierzchli. Nie wiem, czy siê tego obawiaæ, czy siê z tego cieszyæ.~
+@3128 = ~Te potwory wkrótce tu wróc¹!~
+@3129 = ~Widzieliœcie bitwê Baltazara?~
+@3130 = ~Najemnicy walczyli, by nas ochroniæ. Mo¿e nie s¹ ca³kiem Ÿli.~
+@3131 = ~Mnisi s¹ ju¿ niemal tacy jak dawniej.~
+@3132 = ~Nie wiem, co siê sta³o, ¿e Baltazar siê zmieni³, ale czujê siê lepiej, ni¿ kiedykolwiek wczeœniej.~
+
+// Faheed map note
+
+@3140 = "Dom Faheeda"
+
+// Heroic shouts by mercs/monks
+
+@3150 = "Do broni!"
+@3151 = "Broniæ wioski!"
+@3152 = "Za Baltazara!"
+@3153 = "Atakuj¹ nas!"
+
+// Balthazar battle
+
+@3160 = "Pije miksturê wiêkszego leczenia"
+
+// Nice comments by monks
+
+@3170 = "Z woli opata witamy w wiosce."
+@3171 = "IdŸ z b³ogos³awieñstwem Ilmatera."
+@3172 = "Niech twa œcie¿ka bêdzie œcie¿k¹ prawoœci."
+@3173 = "Jak widzi ciê Baltazar, tak i my ciê widzimy."
+
+// Missing in oryginal traify scripts entries
+
+@10000 = ~Ta g³owa milczy.~
+@10001 = ~Jakieœ zaklêcie powstrzymuje ciê od zbli¿enia siê do tej g³owy. Nie wiesz, co jest jego Ÿród³em, ale wyczuwasz, ¿e musi ono byæ gdzieœ w pobli¿u.~
